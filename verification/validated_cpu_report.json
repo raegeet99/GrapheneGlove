@@ -1,6 +1,6 @@
 {
   "status": "PASS",
-  "manifest_files_checked": 21,
+  "manifest_files_checked": 20,
   "runtime": {
     "python": "3.12.0",
     "platform": "Windows-10-10.0.19045-SP0",
