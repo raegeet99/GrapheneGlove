@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "manifest_files_checked": 21,
+  "runtime": {
+    "python": "3.12.0",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "numpy": "2.4.1",
+    "onnxruntime": "1.32.0",
+    "provider": "CPUExecutionProvider",
+    "threads": 2
+  },
+  "training_performed": false,
+  "classification": {
+    "scope": "One held-out device only (manuscript D1, archive D5)",
+    "n": 61,
+    "correct": 61,
+    "accuracy_percent": 100.0,
+    "macro_f1_percent": 100.0,
+    "confusion_matrix_truth_rows_prediction_columns": [
+      [
+        30,
+        0,
+        0
+      ],
+      [
+        0,
+        22,
+        0
+      ],
+      [
+        0,
+        0,
+        9
+      ]
+    ],
+    "maximum_logit_difference": 2.9206275939941406e-06,
+    "matches_archived_seed_predictions": true,
+    "matches_archived_vote": true
+  },
+  "diameter": {
+    "scope": "Independent sensor-pair deployment replay; not nine-fold CV",
+    "single_grasps": {
+      "n": 84,
+      "mae_mm": 3.7761188123729967,
+      "rmse_mm": 5.102023374250062,
+      "bias_mm": 0.31425882334865274
+    },
+    "median_of_three": {
+      "n": 28,
+      "mae_mm": 3.6981760979230915,
+      "rmse_mm": 5.105475471198659,
+      "bias_mm": 0.4973530452698469
+    },
+    "maximum_archived_prediction_difference_mm": 8.404254913330078e-06,
+    "matches_archived_predictions": true
+  }
+}

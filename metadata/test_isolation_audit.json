@@ -1,0 +1,58 @@
+{
+  "classification": {
+    "scope": "Isolation relative to the three included models only",
+    "held_out_device": "D1",
+    "historical_device": "D5",
+    "published_test_examples": 61,
+    "per_model_checks": [
+      {
+        "seed": 0,
+        "training_examples_excluded": 82,
+        "validation_examples_excluded": 27,
+        "test_count": 61,
+        "training_test_index_overlap": 0,
+        "validation_test_index_overlap": 0,
+        "exact_preprocessed_input_overlap_with_training_or_validation": 0
+      },
+      {
+        "seed": 1,
+        "training_examples_excluded": 82,
+        "validation_examples_excluded": 27,
+        "test_count": 61,
+        "training_test_index_overlap": 0,
+        "validation_test_index_overlap": 0,
+        "exact_preprocessed_input_overlap_with_training_or_validation": 0
+      },
+      {
+        "seed": 2,
+        "training_examples_excluded": 82,
+        "validation_examples_excluded": 27,
+        "test_count": 61,
+        "training_test_index_overlap": 0,
+        "validation_test_index_overlap": 0,
+        "exact_preprocessed_input_overlap_with_training_or_validation": 0
+      }
+    ],
+    "other_fold_models_included": false,
+    "important_scope_note": "These observations may have served as source data in other, unreleased cross-validation folds. They are held out from fitting and validation of every included classification model."
+  },
+  "diameter": {
+    "scope": "Independent sensor-pair measurements",
+    "published_test_inputs": 84,
+    "triplets": 28,
+    "source_training_corpus_size": 658,
+    "training_test_path_overlap": 0,
+    "training_test_raw_file_sha256_overlap": 0,
+    "all_84_original_measurement_files_verified": true,
+    "calibration_records_published": false
+  },
+  "excluded_materials": [
+    "Training and validation sample arrays",
+    "Full cross-validation data archives",
+    "Raw training recordings",
+    "Training scripts",
+    "Optimizer states",
+    "Training histories"
+  ],
+  "checked_during_packaging": true
+}

@@ -1,0 +1,23 @@
+{
+  "classification_single_held_out_device": {
+    "n": 61,
+    "correct": 61,
+    "accuracy_percent": 100.0,
+    "note": "This is one device, not the manuscript six-device mean accuracy."
+  },
+  "diameter_independent_sensor_pair": {
+    "single_grasps": {
+      "n": 84,
+      "mae_mm": 3.776119050525484,
+      "rmse_mm": 5.102024009774301,
+      "bias_mm": 0.3142583937872024
+    },
+    "median_of_three": {
+      "n": 28,
+      "mae_mm": 3.6981759752546037,
+      "rmse_mm": 5.105475640793565,
+      "bias_mm": 0.4973523276192801
+    }
+  },
+  "reference_scope": "Archived frozen-model replay; not a new experiment or a retraining run"
+}

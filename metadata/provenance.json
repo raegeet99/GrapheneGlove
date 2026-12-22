@@ -1,0 +1,58 @@
+{
+  "source_archive_basename": "NC_Code.zip",
+  "source_archive_sha256": "e38d1252fdba6bde7459005a6f3ff352984de644a468a9c09a4600a913f788a5",
+  "files": [
+    {
+      "release_file": "models/classification_seed0.onnx",
+      "archived_member": "edge/classification/classification_D5_seed0.onnx",
+      "sha256": "00647ec81b558fe48cde6a33d4c22908fbc39b664df33bd0efaae66f713d7662",
+      "modified": false
+    },
+    {
+      "release_file": "models/classification_seed1.onnx",
+      "archived_member": "edge/classification/classification_D5_seed1.onnx",
+      "sha256": "5ae52de4cd005cc8f9cfab010d2e3c5821cba0d1998e231843a8da0306f49cc7",
+      "modified": false
+    },
+    {
+      "release_file": "models/classification_seed2.onnx",
+      "archived_member": "edge/classification/classification_D5_seed2.onnx",
+      "sha256": "daa5249364a8b39968d3b09e143c63a18cbde7ca48c93f7f4c811f5c52876947",
+      "modified": false
+    },
+    {
+      "release_file": "test_data/classification.npz",
+      "archived_member": "edge/classification/inputs.npz",
+      "source_sha256": "0b586d83253f092d798419c0be11341b8926b505cb06ae6440f007a8d3fb0f39",
+      "operation": "Retain only the prespecified first held-out device (61 of 170 rows)",
+      "historical_device": "D5",
+      "manuscript_device": "D1"
+    },
+    {
+      "release_file": "models/diameter_cnnatt.onnx",
+      "archived_member": "edge/diameter/diameter_cnnatt.onnx",
+      "sha256": "f7541c94cdf866da16d9c98d5bdc483776965f14991f140d84731d8ad816e1c7",
+      "modified": false
+    },
+    {
+      "release_file": "test_data/diameter_inputs.npy",
+      "archived_member": "edge/diameter/inputs.npy",
+      "sha256": "05b72c4eeeb28ada9e9d58be3d01d1150af6010bb12cda89062460cdb14b388b",
+      "modified": false
+    },
+    {
+      "release_file": "test_data/diameter_triplet_ids.npy",
+      "archived_member": "edge/diameter/group_ids.npy",
+      "sha256": "2d3b414d46defe6be5c3393006ad970b9092109bfd45f13ceb7144ff08545a65",
+      "modified": false
+    },
+    {
+      "release_file": "test_data/diameter_expected_predictions_mm.npy",
+      "archived_member": "edge/diameter/reference_prediction_mm.npy",
+      "sha256": "f03135d712cea9b6f42b87be1fd977445bb546bc7387b9e2100d64c5c4ce114f",
+      "modified": false
+    }
+  ],
+  "diameter_truth_source": "Archived independent sensor-pair measurement labels; not model predictions",
+  "local_paths_removed_from_public_metadata": true
+}

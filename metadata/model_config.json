@@ -1,0 +1,45 @@
+{
+  "title": "Task-dependent cross-device generalization in graphene strain-sensing gloves",
+  "release_scope": "Frozen inference and selected test data only",
+  "classification": {
+    "models": [
+      "models/classification_seed0.onnx",
+      "models/classification_seed1.onnx",
+      "models/classification_seed2.onnx"
+    ],
+    "input_shape_per_call": [
+      1,
+      1,
+      65
+    ],
+    "input_dtype": "float32",
+    "preprocessing_state": "Already channel-merged and window-standardized; use as supplied",
+    "class_names": [
+      "Rigid",
+      "Soft",
+      "Fragile"
+    ],
+    "vote": "Hard voting; ties choose the smallest class ID",
+    "test_device": "D1",
+    "historical_device": "D5",
+    "test_count": 61,
+    "selection_rule": "First held-out device in the archived device order; fixed before examining its score"
+  },
+  "diameter": {
+    "model": "models/diameter_cnnatt.onnx",
+    "input_shape_per_call": [
+      1,
+      2,
+      70
+    ],
+    "input_dtype": "float32",
+    "test_count": 84,
+    "triplets": 28,
+    "preprocessing_state": "Already reference-scaled and source-standardized; use as supplied",
+    "output_transform": {
+      "scale": 25.0,
+      "center": 95.0
+    },
+    "aggregation": "Median of three predictions within each supplied triplet"
+  }
+}
